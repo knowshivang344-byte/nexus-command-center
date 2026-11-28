@@ -1,0 +1,11 @@
+services:
+  nexus:
+    build: .
+    container_name: nexus-command-center
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - NEXUS_ALLOW_REGISTRATION=true
+    restart: unless-stopped

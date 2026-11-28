@@ -1,0 +1,17 @@
+# Personal data, SQLite DB, Vault files, and Backups (never share personal data)
+data/
+*.db
+*.sqlite*
+
+# Python virtual environment & caches
+backend/.venv/
+**/__pycache__/
+*.pyc
+
+# Node dependencies
+frontend/node_modules/
+
+# Environment & IDE files
+.env
+.vscode/
+.idea/

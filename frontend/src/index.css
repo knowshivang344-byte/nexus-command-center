@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --nexus-accent: #6366f1;
+  --nexus-accent-hover: #4f46e5;
+  --nexus-accent-soft: rgba(99, 102, 241, 0.14);
+  --nexus-bg: #f8fafc;
+  --nexus-surface: #ffffff;
+  --nexus-surface-2: #f1f5f9;
+  --nexus-border: rgba(15, 23, 42, 0.1);
+  --nexus-text: #0f172a;
+  --nexus-muted: #64748b;
+}
+
+.dark {
+  --nexus-bg: #09090b;
+  --nexus-surface: #111114;
+  --nexus-surface-2: #18181c;
+  --nexus-border: rgba(255, 255, 255, 0.08);
+  --nexus-text: #f4f4f5;
+  --nexus-muted: #a1a1aa;
+}
+
+[data-accent="emerald"] {
+  --nexus-accent: #10b981;
+  --nexus-accent-hover: #059669;
+  --nexus-accent-soft: rgba(16, 185, 129, 0.14);
+}
+[data-accent="cyan"] {
+  --nexus-accent: #06b6d4;
+  --nexus-accent-hover: #0891b2;
+  --nexus-accent-soft: rgba(6, 182, 212, 0.14);
+}
+[data-accent="amber"] {
+  --nexus-accent: #f59e0b;
+  --nexus-accent-hover: #d97706;
+  --nexus-accent-soft: rgba(245, 158, 11, 0.14);
+}
+[data-accent="rose"] {
+  --nexus-accent: #f43f5e;
+  --nexus-accent-hover: #e11d48;
+  --nexus-accent-soft: rgba(244, 63, 94, 0.14);
+}
+
+html, body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--nexus-bg);
+  color: var(--nexus-text);
+}
+
+code, pre, .font-mono {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(113, 113, 122, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(113, 113, 122, 0.55);
+}
+
+.nexus-prose h1, .nexus-prose h2, .nexus-prose h3 {
+  font-weight: 600;
+  margin-top: 1.1em;
+  margin-bottom: 0.45em;
+}
+.nexus-prose h1 { font-size: 1.35rem; }
+.nexus-prose h2 { font-size: 1.15rem; }
+.nexus-prose h3 { font-size: 1rem; }
+.nexus-prose p { margin-bottom: 0.7rem; line-height: 1.65; }
+.nexus-prose ul, .nexus-prose ol { margin-left: 1.25rem; margin-bottom: 0.75rem; list-style: disc; }
+.nexus-prose ol { list-style: decimal; }
+.nexus-prose code {
+  padding: 0.15rem 0.35rem;
+  border-radius: 0.35rem;
+  font-size: 0.85em;
+  background: rgba(127, 127, 140, 0.18);
+}
+.nexus-prose pre {
+  padding: 0.85rem 1rem;
+  border-radius: 0.65rem;
+  overflow-x: auto;
+  margin: 0.75rem 0;
+  background: #0d0d12;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #e4e4e7;
+}
+.nexus-prose pre code {
+  background: transparent;
+  padding: 0;
+}
